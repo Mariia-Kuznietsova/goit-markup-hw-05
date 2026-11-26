@@ -1,0 +1,43 @@
+.team {
+  background-color: #f4f4fd;
+}
+.team-title {
+}
+.team-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.team-member {
+  width: calc((100% - 24px * 3) / 4);
+
+  background-color: #fff;
+  border-radius: 0px 0px 4px 4px;
+  box-shadow:
+    0 2px 1px 0 rgba(46, 47, 66, 0.08),
+    0 1px 1px 0 rgba(46, 47, 66, 0.16),
+    0 1px 6px 0 rgba(46, 47, 66, 0.08);
+}
+.team-member-photo {
+}
+.team-card-content {
+  padding: 32px 16px;
+}
+.team-member-name {
+  margin-bottom: 8px;
+
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  text-align: center;
+  color: #2e2f42;
+}
+.team-member-title {
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.socials-team {
+  align-items: center;
+  gap: 24px;
+}
